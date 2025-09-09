@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://kit.fontawesome.com/0b5415b146.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./styles/fonts.css">
+    <title>Tailwind landing page</title>
+</head>
+
+<body>
+    <header>
+        <nav class="w-auto h-auto flex items-center justify-between px-[80px] py-[24px]">
+            <img class="mr-[32px]" src="./images/Logo.png" alt="Brand Logo">
+            <div class="font-medium">
+                <ul class="flex justify-between items-center gap-8">
+                    <li>
+                        <a class=" text-gray-900 text-base" href="#">Company</a>
+                    </li>
+                    <li>
+                        <a class="text-gray-900 text-base" href="#">Marketplace</a>
+                    </li>
+                    <li>
+                        <a class="text-gray-900 text-base" href="#">Feature</a>
+                    </li>
+                    <li>
+                        <a class="text-gray-900 text-base" href="#">Team</a>
+                    </li>
+                    <li>
+                        <a class="text-gray-900 text-base" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul class=" flex items-center gap-[16px] font-medium">
+                <li><a class="text-gray-900 text-base" href="#">Login</a></li>
+                <li>
+                    <a href="#">
+                        <button class="px-[12px] py-[8px] bg-purple-600 border-none rounded-sm text-white text-base">
+                            Get started
+                        </button>
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+    </header>
+    <main>
+        <!-- banner -->
+        <section class="hero-section px-[80px] py-[24px]">
+            <div class="flex items-center justify-between">
+                <div class="hero-section-container">
+                    <div class="hero-section-title font-black text-6xl mb-[24px]">
+                        <h2 class="text-gray-900">Building digital products & brands.</h2>
+                    </div>
+                    <div class="hero-section-description text-xl font-normal mb-[40px]">
+                        <p class="text-gray-500">
+                            Here at flowbite we focus on markets where technology, innovation,
+                            and capital can unlock long-term value and drive
+                            economic growth.
+                        </p>
+                    </div>
+                    <div class="hero-section-buttons">
+                        <button
+                            class="px-[12px] py-[20px] bg-purple-600 border-none rounded-xl text-white text-base mr-[10px]">Start
+                            30 day free trial</button>
+                        <button
+                            class="px-[12px] py-[20px] bg-gray-200 border-none rounded-xl text-gray-800 text-base mr-[10px]">Pricing
+                            and FAQ</button>
+                    </div>
+                </div>
+                <img class="pb-[96px]" src="./images/Right Content.png" alt="right Content">
+            </div>
+            <img src="./images/Logos.png" alt="brand logos">
+        </section>
+        <!-- Company -->
+        <section class="company-section bg-gray-50 px-[80px] py-[24px] flex items-center justify-between mb-[80px]">
+            <div class="company-info-container">
+                <div class="company-tools-title font-extrabold text-4xl text-gray-900 mb-[16px]">Work with tools you
+                    already use</div>
+                <div class="company-tools-description text-xl font-normal text-gray-500 mb-[32px]">
+                    <p>
+                        Deliver great service experiences fast - without the complexity
+                        of traditional ITSM solutions.Accelerate critical
+                        development work, eliminate toil, and deploy changes with ease.
+                    </p>
+                </div>
+                <div class="company-feature-container">
+                    <img class="mb-[24px]" src="./images/List.png" alt="features">
+                    <p class="font-normal text-gray-500 text-xl">Deliver great service experiences fast - without the
+                        complexity
+                        of
+                        traditional ITSM solutions.
+                    </p>
+                </div>
+            </div>
+            <img src="./images/Image (1).png" alt="image(1)">
+        </section>
+        <!-- Investment -->
+        <section class="investment-section bg-gray-50 px-[80px] py-[24px] flex items-center justify-between mb-[80px]">
+            <img class="mr-[64px]" src="./images/feature-2 1.png" alt="investment picture">
+            <div class="investment-container">
+                <h2 class="font-extrabold text-4xl text-gray-900 mb-[16px]">We invest in the world's potential</h2>
+                <p class="text-xl font-normal text-gray-500 mb-[32px]">Deliver great service experiences fast - without
+                    the
+                    complexity of traditional ITSM
+                    solutions.Accelerate critical
+                    development work, eliminate toil, and deploy changes with ease.</p>
+                <img src="./images/list in investment section.png" alt="investment list">
+            </div>
+        </section>
+        <!-- Trust section -->
+        <section class="trust-section px-[80px] py-[96px] flex items-center justify-between">
+            <div class="trusted-description mr-[40px]">
+                <h4 class="text-base text-purple-600 font-medium">Trusted Worldwide</h4>
+                <h2 class="font-extrabold text-gray-900 text-4xl mb-[16px]">Trusted by over 600 million users and 10,000
+                    teams
+                </h2>
+                <p class="font-normal text-gray-500 text-xl mb-[24px]">Our rigorous security and compliance standards
+                    are at the
+                    heart of
+                    all we do. We
+                    work tirelessly to
+                    protect you and your
+                    customers.</p>
+                <div class="text-base text-purple-600 font-medium">
+                    <h4 class="mt-[24px]">Explore Legality Guide -></h4>
+                    <h4>Visit the Trust Center -></h4>
+                </div>
+            </div>
+            <div class="trusted-logos flex flex-wrap  gap-[32px]">
+                <div class="trusted-card w-[256px]">
+                    <img src="./images/Vector.png" alt="2 ta danda">
+                    <h4 class="text-2xl text-gray-900 font-bold">99.99% uptime</h4>
+                    <p class="text-base text-gray-500 font-light">for Flowbite, with zero maintenance downtime</p>
+                </div>
+                <div class="trusted-card w-[256px]">
+                    <img src="./images/Vector (1).png" alt="2 ta manush">
+                    <h4 class="text-2xl text-gray-900 font-bold">600M+ Users</h4>
+                    <p class="text-base text-gray-500 font-light">trusted by over 600 milion users around the world</p>
+                </div>
+                <div class="trusted-card w-[256px]">
+                    <img src="./images/Vector (2).png" alt="cart">
+                    <h4 class="text-2xl text-gray-900 font-bold">Millions</h4>
+                    <p class="text-base text-gray-500 font-light">of transactions per day</p>
+                </div>
+                <div class="trusted-card w-[256px]">
+                    <img src="./images/Vector (3).png" alt="globe">
+                    <h4 class="text-2xl text-gray-900 font-bold">100+ countries</h4>
+                    <p class="text-base text-gray-500 font-light">have used Flowbite to create functional websites</p>
+                </div>
+            </div>
+        </section>
+        <!-- CEO er bani -->
+        <section class="CEO-section bg-gray-50 px-[110px] py-[95px] flex items-center justify-between mb-[80px]">
+            <div class="text-center px-[224px]">
+                <p class="mb-[24px]"><span class="text-gray-500 text-8xl"><i class="fa-solid fa-quote-left"></i></span>
+                </p>
+                <h3 class="font-semibold text-2xl text-gray-900">"Flowbite is just awesome. It contains tons of
+                    predesigned components and pages starting from login
+                    screen to complex
+                    dashboard. Perfect choice for your next SaaS application."
+                </h3>
+                <div class="mt-[24px]">
+                    <p><span class="inline-block font-semibold text-[16px]"><img src="./images/Avatar.png"
+                                alt="Google er kormokorta">Micheal
+                            Gough
+                            /</span> <span class="text-[14px] text-gray-500">CEO at Google</span></p>
+                </div>
+            </div>
+        </section>
+        <!-- Payment section -->
+        <section class="Payment-section px-[80px] py-[96px] flex items-center justify-between">
+
+        </section>
+    </main>
+</body>
+
+</html>
